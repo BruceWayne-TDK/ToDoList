@@ -1,0 +1,203 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+.app{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:250px;
+    background:#111827;
+    padding:30px 20px;
+    border-right:1px solid #1f2937;
+}
+
+.sidebar h2{
+    margin-bottom:40px;
+    color:#60a5fa;
+}
+
+.navItem{
+    padding:14px;
+    margin-bottom:10px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.navItem:hover{
+    background:#1f2937;
+}
+
+.active{
+    background:#2563eb;
+}
+
+/* MAIN CONTENT */
+
+.content{
+    flex:1;
+    padding:40px;
+}
+
+/* DASHBOARD */
+
+.dashboardM{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.dashboardM h2,
+.dashboardM h3{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TRANSACTION CARD */
+
+.dashboards{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    margin-bottom:30px;
+    
+}
+
+.dashboards h4{
+    margin-bottom:20px;
+}
+
+.dashboards ol{
+    list-style:none;
+}
+
+.dashboards li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#334155;
+    margin-bottom:10px;
+    padding:12px;
+    border-radius:10px;
+}
+
+/* DELETE BUTTON */
+
+.dashboards button{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.dashboards button:hover{
+    opacity:0.85;
+}
+
+/* FORM */
+
+.addExpenseWindow{
+    background:#1e293b;
+    width:450px;
+    padding:25px;
+    border-radius:15px;
+    position: relative;
+    left:300px
+}
+
+.addExpenseWindow label{
+    margin-right:15px;
+}
+
+.expenseName,
+.amount{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#334155;
+    color:white;
+}
+
+.expenseName::placeholder,
+.amount::placeholder{
+    color:#94a3b8;
+}
+
+.update{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+}
+
+.update:hover{
+    background:#1d4ed8;
+}
+
+.pageTitle{
+    margin-bottom:25px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:15px;
+    padding:25px;
+}
+
+.card p{
+    margin-top:10px;
+    font-size:28px;
+    font-weight:700;
+}
+
+.balanceCard{
+    border-left:5px solid #60a5fa;
+}
+
+.incomeCard{
+    border-left:5px solid #22c55e;
+}
+
+.expenseCard{
+    border-left:5px solid #ef4444;
+}
+
+.radioGroup{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.income{
+    color:#22c55e;
+}
+
+.expense{
+    color:#ef4444;
+}
